@@ -10,7 +10,7 @@
   * selected map transmitted to server upon deployment
 * Automated server deployment (server location vote?)
 * Match statistics collection and display
-
+* When match is fully setup, provide each user with a valid steam connect url including ip, port and password _after_ server has responded that it is prepared for players and a copyable ip:port:password string
 
 ## Extras we want
 * Solo queues
