@@ -17,7 +17,12 @@
 ## Matches
 * MatchID
 * status enum(not started, running, done)
-* team1 (list of 5 sorted steamid64s)
-* team2 (list of 5 sorted steamid64s)
+* team1 (list of 5 sorted steamid64s) OR teamID
+* team2 (list of 5 sorted steamid64s) OR teamID
 * captains (list of 2 sorted steamid64s with relation to teams)
 * connect ip:port:password
+* time of match stored in UTC
+
+## Premade Teams
+* teamID
+* members
