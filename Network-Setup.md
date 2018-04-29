@@ -1,5 +1,6 @@
 * primary API server (master server)
 * Slave servers (running on Droplets)
+  * Initial slave setup caches docker images required for srcds locally, then contacts API
   * periodically poll API for commands
   * communicate back to master via API
   * run CS:GO server containers and save the configuration files for the match
