@@ -2,8 +2,9 @@
 * Slave servers (running on Droplets)
   * periodically poll API for commands
   * communicate back to master via API
-  * run CS:GO server containers and save the configuration files for it
+  * run CS:GO server containers and save the configuration files for the match
     * Wait for it to start, then send the connection information back to the API
+    * Report back result, statistics, etc when the match has ended
 * CS:GO servers
   * docker image based on srcds
   * No communication to API itself, everything handled by slave server
