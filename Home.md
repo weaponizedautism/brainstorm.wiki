@@ -1,5 +1,7 @@
-Welcome to the brainstorm wiki!
-
 [Integrity](openness)
 
-[The SUCC](lobby)
+[Lobby](lobby)
+
+[Data](data)
+
+[Network](Network-Setup)
